@@ -1,1 +1,165 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse and compare ClickShop mechanical keyboards.">
+    <title>Shop Our Keyboards | ClickShop</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <header class="site-header" id="top">
+        <a class="site-logo" href="index.html" aria-label="ClickShop home">
+            <img src="" alt="Site logo">
+        </a>
+
+        <nav class="site-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="shop.html" aria-current="page">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="shop-intro" aria-labelledby="shop-title">
+            <h1 id="shop-title">Shop Our Keyboards</h1>
+            <p>Find the sound and feel that fits your setup.</p>
+        </section>
+
+        <section class="shop-controls" aria-label="Filter and sort products">
+            <form class="filter-form" action="shop.html" method="get">
+                <fieldset>
+                    <legend>Sound type</legend>
+                    <label>
+                        <input type="checkbox" name="sound" value="clicky">
+                        Clicky
+                    </label>
+                    <label>
+                        <input type="checkbox" name="sound" value="creamy">
+                        Creamy
+                    </label>
+                    <label>
+                        <input type="checkbox" name="sound" value="silent">
+                        Silent
+                    </label>
+                </fieldset>
+
+                <label for="price-sort">Sort Price</label>
+                <select id="price-sort" name="price-sort">
+                    <option value="featured">Featured</option>
+                    <option value="low-to-high">Low to high</option>
+                    <option value="high-to-low">High to low</option>
+                </select>
+
+                <fieldset>
+                    <legend>Min. Rating</legend>
+                    <label for="rating-4">
+                        <input id="rating-4" type="radio" name="rating" value="4">
+                        <span aria-label="4 stars or higher">★ ★ ★ ★ ☆</span>
+                    </label>
+                    <label for="rating-5">
+                        <input id="rating-5" type="radio" name="rating" value="5">
+                        <span aria-label="5 stars only">★ ★ ★ ★ ★</span>
+                    </label>
+                </fieldset>
+
+                <button type="submit">Apply filters</button>
+            </form>
+        </section>
+
+        <nav class="pagination pagination-top" aria-label="Top product pages">
+            <a class="current-page" href="shop.html" aria-current="page">1</a>
+            <a href="shop.html?page=2">2</a>
+            <a href="shop.html?page=3">3</a>
+            <span aria-hidden="true">…</span>
+            <a href="shop.html?page=7">7</a>
+            <a href="shop.html?page=8">8</a>
+        </nav>
+
+        <section class="product-list" aria-label="Keyboard products">
+            <article class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="../temp_reference/image1.png" alt="Black mechanical keyboard with colorful keycaps">
+                </div>
+                <div class="product-info">
+                    <h2>Nova 75</h2>
+                    <p class="sound-type">Sound type: <strong>Clicky</strong></p>
+                    <button class="sound-button" type="button" aria-label="Play Nova 75 sound sample">🔊 Listen</button>
+                    <p class="price">$129.99</p>
+                    <p class="rating" aria-label="5 out of 5 stars">★ ★ ★ ★ ★ <span>5 / 5</span></p>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="../temp_reference/image3.png" alt="White mechanical keyboard on a desk">
+                </div>
+                <div class="product-info">
+                    <h2>Cloud 80</h2>
+                    <p class="sound-type">Sound type: <strong>Creamy</strong></p>
+                    <button class="sound-button" type="button" aria-label="Play Cloud 80 sound sample">🔊 Listen</button>
+                    <p class="price">$149.99</p>
+                    <p class="rating" aria-label="4 out of 5 stars">★ ★ ★ ★ ☆ <span>4 / 5</span></p>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="../temp_reference/image4.png" alt="Compact dark mechanical keyboard">
+                </div>
+                <div class="product-info">
+                    <h2>Stealth 60</h2>
+                    <p class="sound-type">Sound type: <strong>Silent</strong></p>
+                    <button class="sound-button" type="button" aria-label="Play Stealth 60 sound sample">🔊 Listen</button>
+                    <p class="price">$99.99</p>
+                    <p class="rating" aria-label="5 out of 5 stars">★ ★ ★ ★ ★ <span>5 / 5</span></p>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="../temp_reference/image7.png" alt="Retro-style mechanical keyboard">
+                </div>
+                <div class="product-info">
+                    <h2>Retro 68</h2>
+                    <p class="sound-type">Sound type: <strong>Creamy</strong></p>
+                    <button class="sound-button" type="button" aria-label="Play Retro 68 sound sample">🔊 Listen</button>
+                    <p class="price">$119.99</p>
+                    <p class="rating" aria-label="4 out of 5 stars">★ ★ ★ ★ ☆ <span>4 / 5</span></p>
+                </div>
+            </article>
+        </section>
+
+        <nav class="pagination pagination-bottom" aria-label="Bottom product pages">
+            <a class="current-page" href="shop.html" aria-current="page">1</a>
+            <a href="shop.html?page=2">2</a>
+            <a href="shop.html?page=3">3</a>
+            <span aria-hidden="true">…</span>
+            <a href="shop.html?page=7">7</a>
+            <a href="shop.html?page=8">8</a>
+        </nav>
+
+        <p class="back-to-top"><a href="#top">Back to Top</a></p>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 ClickShop. All rights reserved.</p>
+        <nav aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="social-links">
+            <p>Find us at:</p>
+            <a href="#instagram">Instagram</a>
+            <a href="#youtube">YouTube</a>
+            <a href="#twitter">X</a>
+        </div>
+    </footer>
+</body>
+</html>
