@@ -10,18 +10,17 @@
 </head>
 <body>
 
+
     <header class="site-header" id="top">
         <a class="site-logo" href="index.html" aria-label="ClickShop home">
-            <img src="" alt="Site logo">
+            <img src="images/clickshop-logo.png" alt="ClickShop logo">
         </a>
 
         <nav class="site-nav" aria-label="Main navigation">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a class="active" href="shop.html" aria-current="page">Shop</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+            <a href="index.html">Home</a>
+            <a class="active" href="shop.html" aria-current="page">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
         </nav>
     </header>
 
@@ -33,7 +32,7 @@
 
         <section class="shop-controls" aria-label="Filter and sort products">
             <form class="filter-form" action="shop.html" method="get">
-                <fieldset>
+                <fieldset class="filter-control">
                     <legend>Sound type</legend>
                     <label>
                         <input type="checkbox" name="sound" value="clicky">
@@ -49,14 +48,16 @@
                     </label>
                 </fieldset>
 
-                <label for="price-sort">Sort Price</label>
-                <select id="price-sort" name="price-sort">
-                    <option value="featured">Featured</option>
-                    <option value="low-to-high">Low to high</option>
-                    <option value="high-to-low">High to low</option>
-                </select>
+                <div class="filter-control">
+                    <label for="price-sort">Sort Price</label>
+                    <select id="price-sort" name="price-sort">
+                        <option value="featured">Featured</option>
+                        <option value="low-to-high">Low to high</option>
+                        <option value="high-to-low">High to low</option>
+                    </select>
+                </div>
 
-                <fieldset>
+                <fieldset class="filter-control">
                     <legend>Min. Rating</legend>
                     <label for="rating-4">
                         <input id="rating-4" type="radio" name="rating" value="4">
@@ -68,7 +69,9 @@
                     </label>
                 </fieldset>
 
-                <button type="submit">Apply filters</button>
+                <div class="filter-control">
+                    <button type="submit">Apply filters</button>
+                </div>
             </form>
         </section>
 
@@ -84,12 +87,12 @@
         <section class="product-list" aria-label="Keyboard products">
             <article class="product-card">
                 <div class="product-image-wrapper">
-                    <img src="../temp_reference/image1.png" alt="Black mechanical keyboard with colorful keycaps">
+                    <img src="images/keyboard-01.png" alt="Cream-colored compact mechanical keyboard">
                 </div>
                 <div class="product-info">
-                    <h2>Nova 75</h2>
-                    <p class="sound-type">Sound type: <strong>Clicky</strong></p>
-                    <button class="sound-button" type="button" aria-label="Play Nova 75 sound sample">🔊 Listen</button>
+                    <h2>Compact Cream 75</h2>
+                    <p class="sound-type">Sound type: <strong>Creamy</strong></p>
+                    <button class="sound-button" type="button" aria-label="Play Compact Cream 75 sound sample">🔊 Listen</button>
                     <p class="price">$129.99</p>
                     <p class="rating" aria-label="5 out of 5 stars">★ ★ ★ ★ ★ <span>5 / 5</span></p>
                 </div>
@@ -97,12 +100,12 @@
 
             <article class="product-card">
                 <div class="product-image-wrapper">
-                    <img src="../temp_reference/image3.png" alt="White mechanical keyboard on a desk">
+                    <img src="images/keyboard-02.png" alt="Full-size cream-colored mechanical keyboard with blue accent keys">
                 </div>
                 <div class="product-info">
-                    <h2>Cloud 80</h2>
-                    <p class="sound-type">Sound type: <strong>Creamy</strong></p>
-                    <button class="sound-button" type="button" aria-label="Play Cloud 80 sound sample">🔊 Listen</button>
+                    <h2>Classic Full Size</h2>
+                    <p class="sound-type">Sound type: <strong>Clicky</strong></p>
+                    <button class="sound-button" type="button" aria-label="Play Classic Full Size sound sample">🔊 Listen</button>
                     <p class="price">$149.99</p>
                     <p class="rating" aria-label="4 out of 5 stars">★ ★ ★ ★ ☆ <span>4 / 5</span></p>
                 </div>
@@ -110,29 +113,17 @@
 
             <article class="product-card">
                 <div class="product-image-wrapper">
-                    <img src="../temp_reference/image4.png" alt="Compact dark mechanical keyboard">
+                    <img src="images/keyboard-03.png" alt="White mechanical keyboard with colorful backlighting">
                 </div>
                 <div class="product-info">
-                    <h2>Stealth 60</h2>
-                    <p class="sound-type">Sound type: <strong>Silent</strong></p>
-                    <button class="sound-button" type="button" aria-label="Play Stealth 60 sound sample">🔊 Listen</button>
+                    <h2>Glow Full Size</h2>
+                    <p class="sound-type">Sound type: <strong>Clicky</strong></p>
+                    <button class="sound-button" type="button" aria-label="Play Glow Full Size sound sample">🔊 Listen</button>
                     <p class="price">$99.99</p>
                     <p class="rating" aria-label="5 out of 5 stars">★ ★ ★ ★ ★ <span>5 / 5</span></p>
                 </div>
             </article>
 
-            <article class="product-card">
-                <div class="product-image-wrapper">
-                    <img src="../temp_reference/image7.png" alt="Retro-style mechanical keyboard">
-                </div>
-                <div class="product-info">
-                    <h2>Retro 68</h2>
-                    <p class="sound-type">Sound type: <strong>Creamy</strong></p>
-                    <button class="sound-button" type="button" aria-label="Play Retro 68 sound sample">🔊 Listen</button>
-                    <p class="price">$119.99</p>
-                    <p class="rating" aria-label="4 out of 5 stars">★ ★ ★ ★ ☆ <span>4 / 5</span></p>
-                </div>
-            </article>
         </section>
 
         <nav class="pagination pagination-bottom" aria-label="Bottom product pages">
