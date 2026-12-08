@@ -27,20 +27,15 @@
 .home-page *::after {
   box-sizing: border-box;
 }
-
 .home-page h1,
 .home-page h2,
 .home-page h3,
 .home-page p {
   margin-top: 0;
 }
-
 .home-page img {
   max-width: 100%;
 }
-
-
-
 .home-page .site-header {
   min-height: 100px;
   padding: 18px 13%;
@@ -53,13 +48,11 @@
     var(--deep-purple)
   );
 }
-
 .home-page .logo {
   width: 78px;
   height: 78px;
   object-fit: contain;
 }
-
 .home-page nav {
   flex: 1;
   display: flex;
@@ -68,23 +61,18 @@
   border-radius: 40px;
   padding: 12px 35px;
 }
-
 .home-page nav a {
   color: var(--white);
   font-size: 1.25rem;
   text-decoration: none;
   padding: 4px 25px;
 }
-
 .home-page nav a:hover,
 .home-page nav a.active {
   color: var(--accent-purple);
   font-weight: bold;
   border-bottom: 4px solid var(--accent-purple);
 }
-
-
-
 .home-page .hero {
   text-align: center;
   padding: 55px 20px 35px;
@@ -95,18 +83,15 @@
     var(--dark-purple)
   );
 }
-
 .home-page .hero h1 {
   color: var(--pale-purple);
   font-size: clamp(2.5rem, 6vw, 4.5rem);
   margin-bottom: 10px;
 }
-
 .home-page .hero p {
   font-size: 1.25rem;
   margin-bottom: 25px;
 }
-
 .home-page .primary-button {
   border: 2px solid var(--accent-purple);
   border-radius: 30px;
@@ -117,11 +102,9 @@
   font-weight: bold;
   padding: 12px 45px;
 }
-
 .home-page .primary-button:hover {
   background: var(--light-purple);
 }
-
 .home-page .sound-waves {
   color: var(--accent-purple);
   font-size: 2.5rem;
@@ -129,22 +112,17 @@
   margin-top: 15px;
   overflow: hidden;
 }
-
-
-
 .home-page .shop-section {
   max-width: 1250px;
   margin: 0 auto;
   padding: 45px 30px 90px;
   background: var(--darkest);
 }
-
 .home-page .shop-section > h2 {
   color: var(--pale-purple);
   font-size: 2.4rem;
   margin-bottom: 30px;
 }
-
 .home-page .shop-icon {
   display: inline-block;
   background: var(--primary-purple);
@@ -153,9 +131,6 @@
   padding: 7px 12px;
   margin-right: 10px;
 }
-
-
-
 .home-page .keyboard-row {
   display: grid;
   grid-template-columns: 2fr 1fr;
@@ -172,24 +147,20 @@
     0 0 35px rgba(157, 78, 221, 0.55),
     inset 0 -35px 30px rgba(16, 0, 43, 0.45);
 }
-
 .home-page .keyboard-info {
   min-width: 0;
 }
-
 .home-page .product-heading {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
 }
-
 .home-page .product-heading h3 {
   color: var(--white);
   font-size: 2.1rem;
   margin-bottom: 4px;
 }
-
 .home-page .details {
   display: flex;
   flex-wrap: wrap;
@@ -198,13 +169,11 @@
   font-size: 1.1rem;
   font-weight: bold;
 }
-
 .home-page .details span:not(:last-child)::after {
   content: "|";
   margin-left: 14px;
   color: var(--accent-purple);
 }
-
 .home-page .play-button {
   width: 52px;
   height: 52px;
@@ -215,17 +184,14 @@
   cursor: pointer;
   font-size: 1.35rem;
 }
-
 .home-page .play-button:hover {
   background: var(--light-purple);
 }
-
 .home-page .keyboard-image-wrap {
   position: relative;
   overflow: visible;
   height: 260px;
 }
-
 .home-page .keyboard-image-wrap::after {
   content: "";
   position: absolute;
@@ -240,7 +206,6 @@
   );
   pointer-events: none;
 }
-
 .home-page .keyboard-image-wrap img {
   display: block;
   width: 100%;
@@ -253,26 +218,20 @@
 .home-page .keyboard-row {
   grid-template-columns: 2.4fr 1fr;
 }
-
 .home-page .explanation {
   align-self: center;
   border-left: 3px solid var(--accent-purple);
   padding: 10px 0 10px 30px;
 }
-
 .home-page .explanation h3 {
   color: var(--pale-purple);
   font-size: 2rem;
   margin-bottom: 20px;
 }
-
 .home-page .explanation p {
   color: var(--white);
   font-size: 1.2rem;
 }
-
-
-
 .home-page footer {
   display: grid;
   grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
@@ -281,11 +240,9 @@
   background: var(--dark-purple);
   border-top: 2px solid var(--primary-purple);
 }
-
 .home-page footer p {
   margin: 3px 0;
 }
-
 .home-page .social span {
   display: inline-flex;
   align-items: center;
@@ -303,14 +260,12 @@
   padding: 24px 25px;
   align-items: start;
 }
-
 .home-page .keyboard-image-wrap {
   height: auto;
   min-height: 0;
   margin-top: 20px;
   padding-bottom: 15px;
 }
-
 .home-page .keyboard-image-wrap img {
   display: block;
   width: 100%;
@@ -318,7 +273,6 @@
   max-height: 220px;
   object-fit: contain;
 }
-
 .home-page .explanation {
   align-self: start;
   margin-top: 30px;
