@@ -32,46 +32,57 @@
 
         <section class="shop-controls" aria-label="Filter and sort products">
             <form class="filter-form" action="shop.html" method="get">
-                <fieldset class="filter-control">
-                    <legend>Sound type</legend>
-                    <label>
-                        <input type="checkbox" name="sound" value="clicky">
-                        Clicky
-                    </label>
-                    <label>
-                        <input type="checkbox" name="sound" value="creamy">
-                        Creamy
-                    </label>
-                    <label>
-                        <input type="checkbox" name="sound" value="silent">
-                        Silent
-                    </label>
-                </fieldset>
+                <section class="filter-control">
+                    <div class="filter-buttons">
+                        <input type="checkbox" id="clicky">
+                        <label for="clicky">Clicky</label>
 
-                <div class="filter-control">
-                    <label for="price-sort">Sort Price</label>
-                    <select id="price-sort" name="price-sort">
-                        <option value="featured">Featured</option>
-                        <option value="low-to-high">Low to high</option>
-                        <option value="high-to-low">High to low</option>
-                    </select>
-                </div>
+                        <input type="checkbox" id="creamy">
+                        <label for="creamy">Creamy</label>
 
-                <fieldset class="filter-control">
-                    <legend>Min. Rating</legend>
-                    <label for="rating-4">
-                        <input id="rating-4" type="radio" name="rating" value="4">
-                        <span aria-label="4 stars or higher">★ ★ ★ ★ ☆</span>
-                    </label>
-                    <label for="rating-5">
-                        <input id="rating-5" type="radio" name="rating" value="5">
-                        <span aria-label="5 stars only">★ ★ ★ ★ ★</span>
-                    </label>
-                </fieldset>
+                        <input type="checkbox" id="silent">
+                        <label for="silent">Silent</label>
+                    </div>
 
-                <div class="filter-control">
-                    <button type="submit">Apply filters</button>
-                </div>
+                    <div class="sort-price">
+                        <span>$</span>
+                        <label for="price"></label>
+                        <select name="price" id="">
+                            <option value="default">Sort Price</option>
+                            <option value="">1-99</option>
+                            <option value="">100-199</option>
+                            <option value="">200-299</option>
+                        </select>
+
+                    </div>
+
+                    <div class="rating rating-selector">
+                        Min Rate
+                        <div class="rating-icons">
+
+                            <input type="radio" id="star-rating-5" name="star-rating" value="5">
+                            <label for="star-rating-5">★</label>
+                            
+                            <input type="radio" id="star-rating-4" name="star-rating" value="4">
+                            <label for="star-rating-4">★</label>
+                            
+                            <input type="radio" id="star-rating-3" name="star-rating" value="3">
+                            <label for="star-rating-3">★</label>
+                            
+                            <input type="radio" id="star-rating-2" name="star-rating" value="2">
+                            <label for="star-rating-2">★</label>
+                            
+                            <input type="radio" id="star-rating-1" name="star-rating" value="1">
+                            <label for="star-rating-1">★</label>
+                        </div>                        
+                    </div>
+                    <div class="apply-button">
+                        <button type="submit">Apply filters</button>
+                    </div>
+                </section>
+
+               
+
             </form>
         </section>
 
