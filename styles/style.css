@@ -368,4 +368,15 @@ footer p {
   font-size: 1.5rem;
 }
 
+.shop-page header{
+  position: sticky;
+  top: 0;
+}
+
+.shop-controls{
+  position: sticky;
+  top: 7rem;
+  background-color: var(--dark-purple);
+}
+
 
