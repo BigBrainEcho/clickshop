@@ -1,138 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="styles/style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link
-  href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
-  rel="stylesheet"
->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClickShop Keyboards</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
-<body class="home-page">
-     <header class="site-header">
-    <img src="images/clickshop-logo.png" alt="CS logo" class="logo">
 
+<body class="home-page">
+  <header class="site-header">
+    <img
+      src="images/clickshop-logo.png" alt="ClickShop logo" class="logo">
     <nav>
-      <a href="#" class="active">Home</a>
+      <a href="#">Home</a>
       <a href="shop.html">Shop</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
-
   <main>
     <section class="hero">
       <h1>Shaping Sound</h1>
       <p>
-        An online shop for keyboards that let's you know how it sounds.
+        An online shop for keyboards that lets you know how they sound.
         No more hustle and bustle, just typing.<br>
         Compare mechanical keyboards by sound, price, and rating.<br>
         Find the perfect sound for your setup.
       </p>
-
       <button class="primary-button">Try it!</button>
-
-      <div class="sound-waves">〰〰〰〰〰〰〰〰〰〰</div>
+      <div class="sound-waves">
+        〰〰〰〰〰〰〰〰〰〰
+      </div>
     </section>
-
     <section class="shop-section" id="shop">
       <h2>
         <span class="shop-icon">🛒</span>
         Shop Keyboards
       </h2>
-
-      <article class="keyboard-row">
-        <div class="keyboard-info">
-          <div class="product-heading">
-            <div>
-              <h3>Keyboard A</h3>
-
-              <div class="details">
-                <span>Sound: Thocky</span>
-                <span>Price: $299</span>
-                <span>★★★★★</span>
-                <span>5.0 (354 reviews)</span>
+      <div class="keyboard-list">
+        <article class="keyboard-row">
+          <div class="keyboard-info">
+            <div class="product-heading">
+              <div>
+                <h3>Keyboard A</h3>
+                <div class="details">
+                  <span>Sound: Thocky</span>
+                  <span>Price: $299</span>
+                  <span>★★★★★</span>
+                  <span>5.0 (354 reviews)</span>
+                </div>
               </div>
+              <button class="play-button" aria-label="Play Keyboard A sound">
+                ▶
+              </button>
             </div>
-
-            <button class="play-button" aria-label="Play Keyboard A sound">
-              ▶
-            </button>
+            <div class="keyboard-image-wrap">
+              <img src="images/keyboard-03.png" alt="Keyboard A">
+            </div>
           </div>
-
-          <div class="keyboard-image-wrap">
-            <img src="images/keyboard-03.png" alt="Keyboard A">
-          </div>
-        </div>
-
-        <div class="explanation">
-          <h3>Explanation</h3>
-          <p>
-            A balanced, soft typing sound with a light tactile feel.
-            Great for everyday work, gaming, and quiet shared spaces.
-          </p>
-        </div>
-      </article>
-
-      <article class="keyboard-row">
-        <div class="keyboard-info">
-          <div class="product-heading">
-            <div>
-              <h3>Keyboard B</h3>
-
-              <div class="details">
-                <span>Sound: Clicky</span>
-                <span>Price: $199</span>
-                <span>★★★★★</span>
-                <span>5.0 (214 reviews)</span>
+        </article>
+        <article class="keyboard-row">
+          <div class="keyboard-info">
+            <div class="product-heading">
+              <div>
+                <h3>Keyboard B</h3>
+                <div class="details">
+                  <span>Sound: Clicky</span>
+                  <span>Price: $199</span>
+                  <span>★★★★★</span>
+                  <span>5.0 (214 reviews)</span>
+                </div>
               </div>
+              <button class="play-button" aria-label="Play Keyboard B sound">
+                ▶
+              </button>
             </div>
-
-            <button class="play-button" aria-label="Play Keyboard B sound">
-              ▶
-            </button>
+            <div class="keyboard-image-wrap">
+              <img src="images/keyboard-02.png" alt="Keyboard B">
+            </div>
           </div>
-
-          <div class="keyboard-image-wrap">
-            <img src="images/keyboard-02.png" alt="Keyboard B">
-          </div>
-        </div>
-
-        <div class="explanation">
-          <h3>Explanation</h3>
-          <p>
-            A brighter, clickier sound with a crisp response.
-            Designed for users who enjoy a noticeable and energetic
-            typing experience.
-          </p>
-        </div>
-      </article>
+        </article>
+      </div>
+      <div class="explanation" id="about">
+        <h3>About Our Website</h3>
+        <p>
+          While browsing, press the speaker button to play a sample of what the keyboard will sound like. You can also see it's price and rating to find just the keyboard you need.
+        </p>
+      </div>
     </section>
   </main>
-
   <footer id="contact">
     <div>
       <p>© Totally real copyright</p>
       <p>All the good keyboard stuff.</p>
     </div>
-
     <div>
       <strong>About</strong>
       <p>Contact Us</p>
       <p>Help</p>
       <p>Other Stuff</p>
     </div>
-
     <div>
       <p>Something 1</p>
       <p>Something 2</p>
       <p>Something 3</p>
     </div>
-
     <div class="social">
       <strong>Find us on:</strong>
       <div>
