@@ -358,7 +358,6 @@ footer p {
   margin-left: 1rem;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  grid-template-rows: repeat(3, 1fr);
   
 }
 
@@ -370,6 +369,7 @@ footer p {
   border-radius: 100%;
   aspect-ratio: 1/1;
   height: 40%;
+  font-size: 1.5rem;
   border: 3px  solid var(--deep-purple);
 }
 
